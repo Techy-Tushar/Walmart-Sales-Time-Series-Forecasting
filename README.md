@@ -128,7 +128,6 @@ By combining domain-driven feature engineering with gradient boosting models, th
 **Tushar Rathod**
 
 Aspiring Data Scientist | Data Analyst
-📌 GitHub • LinkedIn • Portfolio
 
 ---
 
